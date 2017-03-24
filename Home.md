@@ -2,4 +2,4 @@ Welcome to the SettingsModule wiki!
 
 Settings Module Demo Program
 
-![](SettingsDemo.mov)
+![](https://github.com/greghe/SettingsModule/wiki/SettingsDemo.mov)
